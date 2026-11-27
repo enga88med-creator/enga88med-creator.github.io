@@ -1,5 +1,5 @@
 /* offline shell — streams are never cached */
-var CACHE = 'quran-radio-v15';
+var CACHE = 'quran-radio-v16';
 var ASSETS = [
   './', './index.html', './styles.css', './app.js', './stations.js', './ayat.js',
   './manifest.webmanifest', './icon.svg', './icons/icon-192.png', './icons/icon-512.png',
